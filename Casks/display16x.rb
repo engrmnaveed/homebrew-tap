@@ -1,6 +1,6 @@
 cask "display16x" do
-  version "0.5.2"
-  sha256 "a600d43a4560d965d4aff1b004b837a622e2e27b61ab69febcb51d206674810a"
+  version "0.5.3"
+  sha256 "07dd623b7b45bfd44b3e89c6d97dc5beafc081d0bcce19ca199e24e3ea46184d"
 
   url "https://github.com/engrmnaveed/macdisplay-16x/releases/download/v#{version}/display16x-#{version}-macos-arm64.zip"
   name "Display 16X"
