@@ -4,6 +4,8 @@ Homebrew packages for [DiskUse16x](https://github.com/engrmnaveed/diskuse16x), a
 
 Also here: [Display 16X](https://github.com/engrmnaveed/macdisplay-16x), menu bar controls for display resolution, brightness and volume. See [Display 16X](#display-16x) below.
 
+And [GameStudio16x](https://github.com/engrmnaveed/GameStudio16x), a desktop app where you see a game run, steer a coding agent and review what changed. See [GameStudio16x](#gamestudio16x) below.
+
 Add the tap and trust it once. Homebrew 6 and later load casks and formulas only from taps you trust.
 
 ```sh
@@ -50,8 +52,24 @@ It needs an Apple silicon Mac with macOS 14 or later, and puts **Display 16X.app
 
 Upgrade with `brew upgrade --cask display16x`. Remove it with `brew uninstall --cask display16x`, after the steps in [Remove Display 16X](https://github.com/engrmnaveed/macdisplay-16x/blob/main/docs/install.md#remove-display-16x), and add `--zap` to also remove its settings.
 
+## GameStudio16x
+
+```sh
+brew install --cask engrmnaveed/tap/gamestudio16x
+```
+
+It puts **GameStudio16x.app** in Applications, for Apple silicon and Intel Macs. The cask follows the newest release, which today is a pre-release.
+
+The studio does nothing without its engine, which is a separate download on each [release's page](https://github.com/engrmnaveed/GameStudio16x/releases). Unpack it, then on the studio's **Home** click **Choose the engine's program…** and pick the `rwgpu` program inside it.
+
+The app is not notarized by Apple, so macOS blocks its first launch until you allow it in **System Settings → Privacy & Security**, as for DiskUse16x above. To skip this step, install with the one command in the release's text instead.
+
+Upgrade with `brew upgrade --cask gamestudio16x`. Remove it with `brew uninstall --cask gamestudio16x`, and add `--zap` to also remove its settings.
+
 ## Maintenance
 
 The [release workflow](https://github.com/engrmnaveed/diskuse16x/blob/main/.github/workflows/publish-cli.yml) renders `Casks/diskuse16x.rb`, `Formula/du16x.rb` and `Formula/du16x-pro.rb` for each version tag and commits them here, and keeps `cask_renames.json` mapping `space16x` to `diskuse16x`. See the [release runbook](https://github.com/engrmnaveed/diskuse16x/blob/main/docs/release.md#homebrew-tap).
 
 Display 16X's [release workflow](https://github.com/engrmnaveed/macdisplay-16x/blob/main/.github/workflows/release.yml) renders `Casks/display16x.rb` for each version tag, commits it here, and then installs it from this tap on a clean Mac. See its [release runbook](https://github.com/engrmnaveed/macdisplay-16x/blob/main/docs/release.md#homebrew-tap).
+
+`Casks/gamestudio16x.rb` is written by hand for each release of GameStudio16x for now, from the release's `.dmg` and the `.sha256` beside it. See its [release runbook](https://github.com/engrmnaveed/GameStudio16x/blob/main/docs/releasing.md).
