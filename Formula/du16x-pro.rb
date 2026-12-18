@@ -1,7 +1,7 @@
 class Du16xPro < Formula
   desc "Disk space explorer for the terminal, Pro edition"
   homepage "https://github.com/engrmnaveed/diskuse16x"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   livecheck do
@@ -14,22 +14,22 @@ class Du16xPro < Formula
 
     on_arm do
       url "https://github.com/engrmnaveed/diskuse16x/releases/download/v#{version}/diskuse16x-pro-aarch64-apple-darwin.tar.gz"
-      sha256 "b7c2c133cd6048ce5524ca7fad8e0fd9eaf86bd7c42bd1a97d8d5e57e30a4b0e"
+      sha256 "2f702897b4e0a60ba8d996f5c2cbcacace6d1c7237b47f571fdd6120bfac778d"
     end
     on_intel do
       url "https://github.com/engrmnaveed/diskuse16x/releases/download/v#{version}/diskuse16x-pro-x86_64-apple-darwin.tar.gz"
-      sha256 "cba0826a55aad10c42bdf50984a80c7d37d020646d70b492625cc3a6daf268da"
+      sha256 "5f54905719f40b0ab1bbfc4b2007c22abf4caf6cecfa7f73c72dcdc9a320cb93"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/engrmnaveed/diskuse16x/releases/download/v#{version}/diskuse16x-pro-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f938832589f27ae609aff2cfe0f3867a7e13903e724acddd8db35807b694e439"
+      sha256 "e283e5384eb4bafd7c7e3701f40b76f50588f0c5ae096ed2ce0373e1c6ec0111"
     end
     on_intel do
       url "https://github.com/engrmnaveed/diskuse16x/releases/download/v#{version}/diskuse16x-pro-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1c3d81d86aa2e335a3acfab5c26b26c8ba771a90da8e89f1592e4845fe1f3e24"
+      sha256 "a9e15b2122cea1fbf4f4f9a1fdab59aa40d492a0b266161f262ebab76b760c0d"
     end
   end
 
