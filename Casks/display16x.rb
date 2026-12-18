@@ -1,6 +1,6 @@
 cask "display16x" do
-  version "0.5.3"
-  sha256 "07dd623b7b45bfd44b3e89c6d97dc5beafc081d0bcce19ca199e24e3ea46184d"
+  version "0.5.4"
+  sha256 "28d581d0ac836f6cb2eddeff55066bd4d172cdadd8c50888fffcf237862f6aad"
 
   url "https://github.com/engrmnaveed/macdisplay-16x/releases/download/v#{version}/display16x-#{version}-macos-arm64.zip"
   name "Display 16X"
@@ -21,23 +21,4 @@ cask "display16x" do
   uninstall quit: "com.16xbrains.macdisplay16x"
 
   zap trash: "~/Library/Application Support/com.16xbrains.macdisplay16x"
-
-  caveats <<~EOS
-    Display 16X is ad hoc signed and not notarized by Apple, so macOS blocks
-    the first launch. To allow it:
-      1. Open Display 16X and click Done in the warning.
-         Don't click Move to Trash, which deletes the app.
-      2. Open System Settings > Privacy & Security.
-      3. Under Security, click Open Anyway next to the Display 16X message.
-      4. Enter your password or use Touch ID, then click Open Anyway.
-
-    Open Anyway appears only after a launch attempt, for about an hour.
-    Or remove the quarantine attribute yourself:
-      xattr -dr com.apple.quarantine "#{appdir}/Display 16X.app"
-
-    An ad hoc signature changes with every build, so macOS treats each
-    update as a new app. After an update, allow the first launch again, and
-    for the brightness and volume keys remove the old Display 16X entry in
-    System Settings > Privacy & Security > Accessibility and add the new one.
-  EOS
 end
